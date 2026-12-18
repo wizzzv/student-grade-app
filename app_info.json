@@ -1,0 +1,210 @@
+{
+  "full": {
+    "file": "model_with_g1g2.joblib",
+    "columns": [
+      "age",
+      "traveltime",
+      "studytime",
+      "failures",
+      "schoolsup",
+      "famsup",
+      "paid",
+      "activities",
+      "nursery",
+      "higher",
+      "internet",
+      "romantic",
+      "famrel",
+      "freetime",
+      "goout",
+      "health",
+      "G1",
+      "G2",
+      "absences_log",
+      "alc_total",
+      "parents_edu",
+      "school_MS",
+      "sex_M",
+      "address_U",
+      "famsize_LE3",
+      "Pstatus_T",
+      "Mjob_health",
+      "Mjob_other",
+      "Mjob_services",
+      "Mjob_teacher",
+      "Fjob_health",
+      "Fjob_other",
+      "Fjob_services",
+      "Fjob_teacher",
+      "reason_home",
+      "reason_other",
+      "reason_reputation",
+      "guardian_mother",
+      "guardian_other"
+    ],
+    "rmse": 1.2069246529802424,
+    "mae": 0.7659593842419631,
+    "r2": 0.8506245340300115
+  },
+  "early": {
+    "file": "model_early.joblib",
+    "columns": [
+      "age",
+      "traveltime",
+      "studytime",
+      "failures",
+      "schoolsup",
+      "famsup",
+      "paid",
+      "activities",
+      "nursery",
+      "higher",
+      "internet",
+      "romantic",
+      "famrel",
+      "freetime",
+      "goout",
+      "health",
+      "absences_log",
+      "alc_total",
+      "parents_edu",
+      "school_MS",
+      "sex_M",
+      "address_U",
+      "famsize_LE3",
+      "Pstatus_T",
+      "Mjob_health",
+      "Mjob_other",
+      "Mjob_services",
+      "Mjob_teacher",
+      "Fjob_health",
+      "Fjob_other",
+      "Fjob_services",
+      "Fjob_teacher",
+      "reason_home",
+      "reason_other",
+      "reason_reputation",
+      "guardian_mother",
+      "guardian_other"
+    ],
+    "rmse": 2.817912422063949,
+    "mae": 2.122633673970263,
+    "r2": 0.1857196787011416
+  },
+  "defaults": {
+    "school": "GP",
+    "sex": "F",
+    "age": 17,
+    "address": "U",
+    "famsize": "GT3",
+    "Pstatus": "T",
+    "Medu": 2,
+    "Fedu": 2,
+    "Mjob": "other",
+    "Fjob": "other",
+    "reason": "course",
+    "guardian": "mother",
+    "traveltime": 1,
+    "studytime": 2,
+    "failures": 0,
+    "schoolsup": "no",
+    "famsup": "yes",
+    "paid": "no",
+    "activities": "no",
+    "nursery": "yes",
+    "higher": "yes",
+    "internet": "yes",
+    "romantic": "no",
+    "famrel": 4,
+    "freetime": 3,
+    "goout": 3,
+    "Dalc": 1,
+    "Walc": 2,
+    "health": 4,
+    "absences": 2,
+    "G1": 11,
+    "G2": 11
+  },
+  "options": {
+    "school": [
+      "GP",
+      "MS"
+    ],
+    "sex": [
+      "F",
+      "M"
+    ],
+    "address": [
+      "R",
+      "U"
+    ],
+    "famsize": [
+      "GT3",
+      "LE3"
+    ],
+    "Pstatus": [
+      "A",
+      "T"
+    ],
+    "Mjob": [
+      "at_home",
+      "health",
+      "other",
+      "services",
+      "teacher"
+    ],
+    "Fjob": [
+      "at_home",
+      "health",
+      "other",
+      "services",
+      "teacher"
+    ],
+    "reason": [
+      "course",
+      "home",
+      "other",
+      "reputation"
+    ],
+    "guardian": [
+      "father",
+      "mother",
+      "other"
+    ],
+    "schoolsup": [
+      "no",
+      "yes"
+    ],
+    "famsup": [
+      "no",
+      "yes"
+    ],
+    "paid": [
+      "no",
+      "yes"
+    ],
+    "activities": [
+      "no",
+      "yes"
+    ],
+    "nursery": [
+      "no",
+      "yes"
+    ],
+    "higher": [
+      "no",
+      "yes"
+    ],
+    "internet": [
+      "no",
+      "yes"
+    ],
+    "romantic": [
+      "no",
+      "yes"
+    ]
+  },
+  "n_students": 649,
+  "n_train": 519,
+  "n_test": 130
+}
