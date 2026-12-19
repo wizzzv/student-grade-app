@@ -4,7 +4,7 @@ Streamlit web app that predicts the final grade (G3, 0–20) of a secondary-scho
 and shows a Pass / Fail label (pass mark: 10).
 Project 13, team **Gradient Decent**, Introduction to Machine Learning, KBTU.
 
-**Live app:** _paste the Streamlit link here_
+**Live app:** [_Streamlit link_](https://student-grade-predictor-app.streamlit.app/)
 
 ## What the app does
 - Two modes (switch at the top):
