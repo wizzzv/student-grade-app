@@ -43,6 +43,19 @@ It re-creates the model files with your versions. Then use the same versions in 
 4. In *Advanced settings* choose Python 3.12 or 3.13, then **Deploy**.
 5. Open the link on a phone (no login must be needed) and test both modes.
 
+## Model
+- We compared three models: Linear Regression, KNN and a Decision Tree.
+  Linear Regression was the best (test RMSE 1.207, vs 1.389 for the Decision Tree and 1.592 for KNN).
+- Each saved model is a scikit-learn Pipeline: StandardScaler + Linear Regression.
+- Data split: 80/20, random_state=42 (519 train / 130 test students).
+
+| Model | Features | RMSE | MAE | R² |
+|---|---|---|---|---|
+| With G1 / G2 | 39 | 1.207 | 0.766 | 0.851 |
+| Early (no G1 / G2) | 37 | 2.818 | 2.123 | 0.186 |
+
+`check_predictions.py` confirms the app gives the same predictions as the notebook (difference < 1e-14).
+
 ## Data
 Cortez, P. and Silva, A. (2008). Using data mining to predict secondary school student performance.
 UCI Machine Learning Repository, *Student Performance* data set.
